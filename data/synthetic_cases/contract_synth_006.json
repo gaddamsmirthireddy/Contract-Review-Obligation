@@ -1,0 +1,52 @@
+[
+  {
+    "contract_id": "SYNTH-006",
+    "matter_id": "matter-006",
+    "party_a": "GlobalTech Inc",
+    "party_b": "DataFlow Partners",
+    "effective_date": "2026-03-15",
+    "expiry_date": "2027-03-15",
+    "clause_type": "limitation_of_liability",
+    "text": "LIMITATION OF LIABILITY: Neither party shall be liable for any indirect or consequential damages. Total liability under this agreement is capped at USD 50,000 or three months of fees whichever is lower."
+  },
+  {
+    "contract_id": "SYNTH-006",
+    "matter_id": "matter-006",
+    "party_a": "GlobalTech Inc",
+    "party_b": "DataFlow Partners",
+    "effective_date": "2026-03-15",
+    "expiry_date": "2027-03-15",
+    "clause_type": "intellectual_property",
+    "text": "INTELLECTUAL PROPERTY: All work product created under this agreement shall be jointly owned by both parties with equal rights to use. Vendor retains all pre-existing background IP without restriction."
+  },
+  {
+    "contract_id": "SYNTH-006",
+    "matter_id": "matter-006",
+    "party_a": "GlobalTech Inc",
+    "party_b": "DataFlow Partners",
+    "effective_date": "2026-03-15",
+    "expiry_date": "2027-03-15",
+    "clause_type": "governing_law",
+    "text": "GOVERNING LAW: This agreement is governed by the laws of California USA. Disputes shall be resolved through litigation in the state courts of San Francisco County."
+  },
+  {
+    "contract_id": "SYNTH-006",
+    "matter_id": "matter-006",
+    "party_a": "GlobalTech Inc",
+    "party_b": "DataFlow Partners",
+    "effective_date": "2026-03-15",
+    "expiry_date": "2027-03-15",
+    "clause_type": "indemnification",
+    "text": "INDEMNIFICATION: Vendor shall indemnify Client against all third-party claims arising from Vendor negligence. Client indemnification obligations are limited to claims arising from Client-provided materials only."
+  },
+  {
+    "contract_id": "SYNTH-006",
+    "matter_id": "matter-006",
+    "party_a": "GlobalTech Inc",
+    "party_b": "DataFlow Partners",
+    "effective_date": "2026-03-15",
+    "expiry_date": "2027-03-15",
+    "clause_type": "force_majeure",
+    "text": "FORCE MAJEURE: Neither party shall be held liable for delays or failure to perform resulting from acts of God, natural disasters, earthquakes, floods, war, or government embargoes, provided the affected party notifies the other within five (5) business days."
+  }
+]

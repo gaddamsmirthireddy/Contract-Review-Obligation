@@ -1,0 +1,12 @@
+[
+  {
+    "contract_id": "SYNTH-003",
+    "matter_id": "matter-003",
+    "party_a": "Orbital Logistics Corp",
+    "party_b": "DeepSea Salvage LLC",
+    "effective_date": "2026-06-01",
+    "expiry_date": "2028-06-01",
+    "clause_type": "maritime_salvage_and_space_debris",
+    "text": "SALVAGE AND ORBITAL DEBRIS: DeepSea Salvage LLC shall recover any sunken maritime containers or de-orbited satellite payloads within international waters and retain forty percent (40%) of recovered scrap value."
+  }
+]

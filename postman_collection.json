@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "Contract Review & Obligation Management API (v1.2)",
+    "description": "Postman collection covering System Probes, Matters, Contracts, LangGraph Workflow, and Counsel Review Gate.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:8000" },
+    { "key": "matterId", "value": "" },
+    { "key": "contractId", "value": "" },
+    { "key": "runId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. System Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "2. System Ready",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/ready"
+      }
+    },
+    {
+      "name": "3. Create Matter",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Acme MSA Review\",\n  \"description\": \"Synthetic test matter\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/matters"
+      }
+    },
+    {
+      "name": "4. List Matters",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/matters"
+      }
+    },
+    {
+      "name": "5. Upload Contract",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "matter_id", "value": "{{matterId}}", "type": "text" },
+            { "key": "parties", "value": "Acme Corp / TechServ", "type": "text" },
+            { "key": "file", "type": "file", "src": "data/synthetic_cases/contract_synth_001.json" }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/contracts/upload"
+      }
+    },
+    {
+      "name": "6. Start Workflow",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"matter_id\": \"{{matterId}}\",\n  \"contract_id\": \"{{contractId}}\",\n  \"playbook_matter_id\": \"GLOBAL_PLAYBOOK\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workflow/start"
+      }
+    },
+    {
+      "name": "7. Get Workflow State",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/workflow/{{runId}}/state"
+      }
+    },
+    {
+      "name": "8. Submit Counsel Decision (APPROVED)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"decision\": \"APPROVED\",\n  \"rationale\": \"Reviewed deviations and verified playbook citations.\",\n  \"reviewer_id\": \"user-counsel-1\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workflow/{{runId}}/counsel-decision"
+      }
+    },
+    {
+      "name": "9. Get Final Report",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/workflow/{{runId}}/report"
+      }
+    }
+  ]
+}

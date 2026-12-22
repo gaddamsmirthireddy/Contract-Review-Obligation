@@ -1,0 +1,6 @@
+clause_id,contract_id,matter_id,party_a,party_b,clause_type,effective_date,text
+C001,SYNTH-002,matter-002,GlobalTech Inc,DataFlow Partners,limitation_of_liability,2026-03-15,"LIMITATION OF LIABILITY: Neither party shall be liable for any indirect or consequential damages. Total liability under this agreement is capped at USD 50,000 or three months of fees whichever is lower."
+C002,SYNTH-002,matter-002,GlobalTech Inc,DataFlow Partners,intellectual_property,2026-03-15,"INTELLECTUAL PROPERTY: All work product created under this agreement shall be jointly owned by both parties with equal rights to use. Vendor retains all pre-existing background IP without restriction."
+C003,SYNTH-002,matter-002,GlobalTech Inc,DataFlow Partners,governing_law,2026-03-15,"GOVERNING LAW: This agreement is governed by the laws of California USA. Disputes shall be resolved through litigation in the state courts of San Francisco County."
+C004,SYNTH-002,matter-002,GlobalTech Inc,DataFlow Partners,indemnification,2026-03-15,"INDEMNIFICATION: Vendor shall indemnify Client against all third-party claims arising from Vendor negligence. Client indemnification obligations are limited to claims arising from Client-provided materials only."
+

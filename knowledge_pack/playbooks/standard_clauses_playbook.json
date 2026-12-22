@@ -1,0 +1,51 @@
+[
+  {
+    "text": "CONFIDENTIALITY CLAUSE: Each party agrees to hold all Confidential Information of the other party in strict confidence and not to disclose such information to any third party without prior written consent. Confidential Information shall be protected for a period of five (5) years from the date of disclosure. Each party shall use the Confidential Information solely for the purposes of this Agreement. 'Confidential Information' means any non-public information disclosed by one party to the other, either directly or indirectly, in writing, orally, or by inspection of tangible objects.",
+    "clause_type": "confidentiality",
+    "playbook_version": "2.1",
+    "source": "playbook_confidentiality_v2.1.json"
+  },
+  {
+    "text": "PAYMENT TERMS CLAUSE: Invoices shall be paid within thirty (30) days of receipt. Late payments shall accrue interest at a rate of one and a half percent (1.5%) per month compounded monthly. The Client shall dispute any invoice in writing within fifteen (15) days of receipt. All payments shall be made in USD unless otherwise agreed in writing. Wire transfer or ACH are the only accepted payment methods for invoices exceeding USD 10,000.",
+    "clause_type": "payment_terms",
+    "playbook_version": "3.0",
+    "source": "playbook_payment_v3.0.json"
+  },
+  {
+    "text": "LIMITATION OF LIABILITY CLAUSE: In no event shall either party be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, regardless of the cause of action or the theory of liability, even if advised of the possibility of such damages. Each party's total cumulative liability arising out of or related to this Agreement shall not exceed the total fees paid or payable by Client to Vendor in the twelve (12) months immediately preceding the event giving rise to the claim.",
+    "clause_type": "limitation_of_liability",
+    "playbook_version": "1.5",
+    "source": "playbook_liability_v1.5.json"
+  },
+  {
+    "text": "TERMINATION FOR CAUSE CLAUSE: Either party may terminate this Agreement immediately upon written notice if the other party materially breaches this Agreement and fails to cure such breach within thirty (30) days after receipt of written notice specifying the breach in reasonable detail. Material breach includes non-payment, unauthorized disclosure of Confidential Information, and violation of applicable law.",
+    "clause_type": "termination",
+    "playbook_version": "2.0",
+    "source": "playbook_termination_v2.0.json"
+  },
+  {
+    "text": "GOVERNING LAW AND DISPUTE RESOLUTION: This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, USA, without regard to its conflict of laws principles. Any dispute arising out of or in connection with this Agreement shall be first submitted to mediation. If mediation fails within sixty (60) days, the dispute shall be resolved by binding arbitration under the rules of the American Arbitration Association.",
+    "clause_type": "governing_law",
+    "playbook_version": "1.2",
+    "source": "playbook_governing_law_v1.2.json"
+  },
+  {
+    "text": "INTELLECTUAL PROPERTY CLAUSE: All intellectual property created by Vendor in performance of Services under this Agreement shall be considered work-for-hire and shall be the exclusive property of Client upon full payment of all fees. Vendor retains a non-exclusive, royalty-free license to use pre-existing intellectual property (background IP) incorporated into deliverables. Vendor must disclose all background IP prior to commencement of Services.",
+    "clause_type": "intellectual_property",
+    "playbook_version": "2.3",
+    "source": "playbook_ip_v2.3.json"
+  },
+  {
+    "text": "RENEWAL AND NOTICE CLAUSE: This Agreement shall automatically renew for successive one-year terms unless either party provides written notice of non-renewal at least ninety (90) days before the end of the then-current term. Notice shall be provided by certified mail or overnight courier to the addresses listed in Schedule A. Electronic notice is not acceptable for renewal and termination notifications.",
+    "clause_type": "renewal",
+    "playbook_version": "1.0",
+    "source": "playbook_renewal_v1.0.json"
+  },
+  {
+    "text": "INDEMNIFICATION CLAUSE: Each party (the 'Indemnifying Party') shall indemnify, defend, and hold harmless the other party (the 'Indemnified Party') from and against any third-party claims, damages, losses, and expenses, including reasonable attorney fees, arising out of or related to: (a) breach of this Agreement; (b) negligence or willful misconduct; or (c) infringement of third-party intellectual property rights by the Indemnifying Party.",
+    "clause_type": "indemnification",
+    "playbook_version": "1.8",
+    "source": "playbook_indemnification_v1.8.json"
+  }
+]
+

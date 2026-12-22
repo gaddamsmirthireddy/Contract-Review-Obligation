@@ -1,0 +1,43 @@
+[
+  {
+    "contract_id": "SYNTH-001",
+    "matter_id": "matter-001",
+    "party_a": "Acme Corporation",
+    "party_b": "TechServ Solutions Ltd",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2027-01-01",
+    "clause_type": "confidentiality",
+    "text": "CONFIDENTIALITY: Each party agrees to keep the other party's confidential information secret and not share it with third parties. This obligation lasts for three (3) years from the date of disclosure. Confidential information may be used only for purposes related to this engagement."
+  },
+  {
+    "contract_id": "SYNTH-001",
+    "matter_id": "matter-001",
+    "party_a": "Acme Corporation",
+    "party_b": "TechServ Solutions Ltd",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2027-01-01",
+    "clause_type": "payment_terms",
+    "text": "PAYMENT TERMS: The Client shall pay all invoices within forty-five (45) days of receipt. Late payments will incur a penalty of two percent (2%) per month. Disputes must be raised in writing within ten (10) days of invoice receipt."
+  },
+  {
+    "contract_id": "SYNTH-001",
+    "matter_id": "matter-001",
+    "party_a": "Acme Corporation",
+    "party_b": "TechServ Solutions Ltd",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2027-01-01",
+    "clause_type": "termination",
+    "text": "TERMINATION: Either party may terminate this agreement with sixty (60) days written notice for any breach. The breaching party shall have fifteen (15) days to cure any such breach before termination becomes effective."
+  },
+  {
+    "contract_id": "SYNTH-001",
+    "matter_id": "matter-001",
+    "party_a": "Acme Corporation",
+    "party_b": "TechServ Solutions Ltd",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2027-01-01",
+    "clause_type": "renewal",
+    "text": "RENEWAL: This agreement automatically renews for one-year periods unless either party provides thirty (30) days written notice of non-renewal. Email notice is acceptable for renewal communications."
+  }
+]
+
